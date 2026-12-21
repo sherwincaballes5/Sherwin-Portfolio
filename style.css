@@ -528,3 +528,10 @@ figcaption {
     translate: none;
   }
 }
+
+/* Hide the Menu button on laptops and desktops */
+@media (min-width: 801px) {
+  .menu-btn {
+    display: none;
+  }
+}
